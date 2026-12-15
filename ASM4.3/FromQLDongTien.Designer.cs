@@ -1,6 +1,4 @@
 #nullable disable
-// GIAO DIỆN FORM CHÍNH (Quản lý dòng tiền giao dịch)
-// (File do Form Designer tạo ra - nên chỉnh giao diện bằng cách kéo thả trong Designer.)
 namespace ASM4._3;
 
 partial class FromQLDongTien
@@ -267,24 +265,24 @@ partial class FromQLDongTien
 
     #endregion
 
-    private MenuStrip menuStrip1; // Thanh menu
-    private ToolStripMenuItem mnuThongKe; // Menu "Thống kê"
-    private ToolStripMenuItem mnuBangKeLoaiTien; // Mục "Bảng kê các loại tiền" (F1)
-    private Label lblTitle; // Tiêu đề form
-    private Label lblHinhThuc; // Nhãn "Hình thức"
-    private ComboBox cboHinhThuc; // Chọn Nộp tiền / Rút tiền
-    private Label lblMaGd; // Nhãn "MGD"
-    private TextBox txtMaGd; // Nhập mã giao dịch
-    private Label lblSoTien; // Nhãn "Số tiền"
-    private TextBox txtSoTien; // Nhập số tiền (tự định dạng)
-    private Label lblGhiChu; // Nhãn "Ghi Chú"
-    private TextBox txtGhiChu; // Ghi chú nhiều dòng
-    private Button btnThem; // Nút Thêm giao dịch
-    private DataGridView dgvGiaoDich; // Lưới danh sách giao dịch
-    private DataGridViewTextBoxColumn colSTT; // Cột STT
-    private DataGridViewTextBoxColumn colMaGD; // Cột Mã GD
-    private DataGridViewTextBoxColumn colHinhThuc; // Cột Hình thức
-    private DataGridViewTextBoxColumn colSoTien; // Cột Số tiền
-    private Label lblSoDuLabel; // Nhãn "Số dư:"
-    private Label lblSoDu; // Hiển thị số dư hiện tại
+    private MenuStrip menuStrip1;
+    private ToolStripMenuItem mnuThongKe;
+    private ToolStripMenuItem mnuBangKeLoaiTien;
+    private Label lblTitle;
+    private Label lblHinhThuc;
+    private ComboBox cboHinhThuc;
+    private Label lblMaGd;
+    private TextBox txtMaGd;
+    private Label lblSoTien;
+    private TextBox txtSoTien;
+    private Label lblGhiChu;
+    private TextBox txtGhiChu;
+    private Button btnThem;
+    private DataGridView dgvGiaoDich;
+    private DataGridViewTextBoxColumn colSTT;
+    private DataGridViewTextBoxColumn colMaGD;
+    private DataGridViewTextBoxColumn colHinhThuc;
+    private DataGridViewTextBoxColumn colSoTien;
+    private Label lblSoDuLabel;
+    private Label lblSoDu;
 }
