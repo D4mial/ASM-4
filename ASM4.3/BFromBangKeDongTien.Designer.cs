@@ -1,4 +1,6 @@
 #nullable disable
+// GIAO DIỆN FORM BẢNG KÊ CÁC LOẠI TIỀN
+// (File do Form Designer tạo ra - nên chỉnh giao diện bằng cách kéo thả trong Designer.)
 namespace ASM4._3;
 
 partial class BFromBangKeDongTien
@@ -167,14 +169,14 @@ partial class BFromBangKeDongTien
 
     #endregion
 
-    private Label lblTitle;
-    private Label lblTongTienLabel;
-    private Label lblTongTien;
-    private DataGridView dgvBangKe;
-    private DataGridViewTextBoxColumn colMenhGia;
-    private DataGridViewTextBoxColumn colSoTo;
-    private DataGridViewTextBoxColumn colThanhTien;
-    private Button btnLuu;
-    private Label lblTongCongLabel;
-    private Label lblTongCong;
+    private Label lblTitle; // Tiêu đề "Bảng kê các loại tiền"
+    private Label lblTongTienLabel; // Nhãn "Tổng số tiền:"
+    private Label lblTongTien; // Hiển thị tổng số tiền cần kê
+    private DataGridView dgvBangKe; // Lưới bảng kê các mệnh giá
+    private DataGridViewTextBoxColumn colMenhGia; // Cột Mệnh giá (chỉ đọc)
+    private DataGridViewTextBoxColumn colSoTo; // Cột Số tờ (nhập ở chế độ nộp tiền)
+    private DataGridViewTextBoxColumn colThanhTien; // Cột Thành tiền = mệnh giá x số tờ (chỉ đọc)
+    private Button btnLuu; // Nút Lưu / Cập nhật
+    private Label lblTongCongLabel; // Nhãn "Tổng cộng:"
+    private Label lblTongCong; // Hiển thị tổng cộng các thành tiền
 }
